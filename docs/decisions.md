@@ -2,6 +2,19 @@
 
 A running log, newest first. Each entry says what was decided and why.
 
+## 2026-12-24: Built with core 1.21.0
+
+The root's exact core version moves from 1.18.1 to 1.21.0. The panel and the
+pack keep `^1.18.0`.
+
+- **The engine's budget rises from 625 to 690 KB, and each language's from 75
+  to 94 KB.** With core 1.21.0 the engine is 653.9 KB and the largest language
+  89.1 KB, compressed; the budgets are about 5% above, as before.
+- **The new rule `link-line-contrast` (WCAG 1.4.11) has a title for editors**
+  in the five languages. Sanity and Contentful leave it out, as they do the
+  other color rules: fields are checked without the website's styles.
+  WordPress's editor runs it only on blocks with colors of the author's.
+
 ## 2026-11-23: Built with core 1.18.1
 
 Core 1.18.1, released on 2026-11-23, fixes SureA11y/core#428: `p-as-heading`

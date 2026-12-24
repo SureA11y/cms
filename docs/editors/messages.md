@@ -2,7 +2,7 @@
 
 <!-- Made by scripts/editor-docs.mjs from the build and the panel's messages. Do not edit by hand. -->
 
-Every rule the checker runs, 138 in all, by the name the plugin
+Every rule the checker runs, 139 in all, by the name the plugin
 shows. The checker puts each finding in one of four groups: **to fix**
 (it is sure), **likely problem** (the evidence points to one: confirm it),
 **needs a person** (only a person can tell: answer the question) and
@@ -12,7 +12,7 @@ The 12 rules editors meet most have their messages written for
 editors, listed with what to do. The others are rarer, and their messages
 are the engine's own.
 
-## In your content (114)
+## In your content (115)
 
 Fixed in the post or page, by whoever writes it.
 
@@ -395,6 +395,10 @@ WCAG 2.1.1 (A), 2.1.3 (AAA), 2.4.7 (AA), 2.4.13 (AAA) · EN 301 549 9.2.1.1, 9.2
 #### Language settings on parts of the page are valid
 
 WCAG 3.1.2 (AA) · EN 301 549 9.3.1.2 · Rule `valid-lang`
+
+#### Lines that mark links in text are easy to see
+
+WCAG 1.4.11 (AA) · EN 301 549 9.1.4.11 · Rule `link-line-contrast`
 
 #### Links in text stand out by more than their colour
 

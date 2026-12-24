@@ -25,7 +25,12 @@ import { assetFieldsOf } from './content.js';
 import { MESSAGE_SOURCE, VERSION } from './preview-protocol.js';
 
 // The fields are checked without the website's styles, so colours can't be.
-const LEFT_OUT = ['contrast-minimum', 'contrast-computable', 'link-in-text-block'];
+const LEFT_OUT = [
+  'contrast-minimum',
+  'contrast-computable',
+  'link-in-text-block',
+  'link-line-contrast'
+];
 
 const blobUrl = (text) => URL.createObjectURL(new Blob([text], { type: 'text/javascript' }));
 

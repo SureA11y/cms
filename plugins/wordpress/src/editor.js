@@ -556,7 +556,12 @@
 	 */
 	// Only rules the content profile runs: naming rules replaces the profile, so
 	// an AAA rule such as contrast-enhanced would otherwise join in.
-	const CONTRAST_RULES = [ 'contrast-minimum', 'contrast-computable', 'link-in-text-block' ].filter(
+	const CONTRAST_RULES = [
+		'contrast-minimum',
+		'contrast-computable',
+		'link-in-text-block',
+		'link-line-contrast',
+	].filter(
 		( id ) => ! ( Array.isArray( config.disabledRules ) && config.disabledRules.includes( id ) )
 	);
 	// WordPress marks the colours an author picks with has-…-color and
