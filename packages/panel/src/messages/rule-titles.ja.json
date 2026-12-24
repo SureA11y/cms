@@ -78,6 +78,7 @@
   "landmark-one-main": "ページがメインコンテンツを示している",
   "landmark-unique": "同じ種類のページ領域にそれぞれ異なる名前がある",
   "link-in-text-block": "文中のリンクが色以外でも区別できる",
+  "link-line-contrast": "文中のリンクを示す線が見やすい",
   "link-name-present": "リンクにテキストがある",
   "link-name-quality": "リンクのテキストがリンク先を伝える",
   "link-name-quality-link-only": "リンクのテキストだけで意味が分かる",

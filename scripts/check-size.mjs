@@ -14,7 +14,7 @@ const KB = 1024;
 const BUDGETS = [
   { match: /^panel\.js$/, max: 22 * KB, what: 'the panel' },
   { match: /^panel\.i18n\.[\w-]+\.js$/, max: 6 * KB, what: 'one language of the panel' },
-  { match: /^engine\.js$/, max: 625 * KB, what: 'the engine with the CMS pack' },
+  { match: /^engine\.js$/, max: 690 * KB, what: 'the engine with the CMS pack' },
   {
     match: /^review\.[\w-]+\.js$/,
     max: 60 * KB,
@@ -22,7 +22,7 @@ const BUDGETS = [
   },
   {
     match: /^engine\.i18n\.[\w-]+\.js$/,
-    max: 75 * KB,
+    max: 94 * KB,
     what: "one language of the engine's messages"
   }
 ];

@@ -24,7 +24,12 @@ import { PACK } from '../dist/pack.js';
 export { publishedId };
 
 // The fields are checked without the website's styles, so colours can't be.
-const LEFT_OUT = ['contrast-minimum', 'contrast-computable', 'link-in-text-block'];
+const LEFT_OUT = [
+  'contrast-minimum',
+  'contrast-computable',
+  'link-in-text-block',
+  'link-line-contrast'
+];
 
 /**
  * An image's address on Sanity's image CDN, from its asset id

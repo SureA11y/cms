@@ -78,6 +78,7 @@
   "landmark-one-main": "La página marca su contenido principal",
   "landmark-unique": "Las regiones del mismo tipo tienen nombres distintos",
   "link-in-text-block": "Los enlaces dentro del texto se distinguen por algo más que el color",
+  "link-line-contrast": "Las líneas que marcan los enlaces dentro del texto se ven bien",
   "link-name-present": "Los enlaces tienen texto",
   "link-name-quality": "El texto del enlace dice adónde lleva",
   "link-name-quality-link-only": "El texto del enlace se entiende por sí solo",
